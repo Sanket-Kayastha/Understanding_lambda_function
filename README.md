@@ -5,3 +5,6 @@ lambda arguments: expression
 names = ["Alice", "Bob", "Charlie"]
 names.sort(key=lambda x: len(x))
 print(names)  # ['Bob', 'Alice', 'Charlie']
+
+
+Use lambda for short, simple, one-off functions. Use def for longer, reusable, or complex functions.
